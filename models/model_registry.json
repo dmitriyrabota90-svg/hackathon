@@ -1,0 +1,20 @@
+{
+  "binary_public_best": {
+    "score": 0.60309,
+    "model_path": "models/medical_tokens_tfidf_binary_model.pkl; models/medical_tokens_catboost_binary_model.pkl",
+    "submission_path": "submissions/final/submission_binary_public_best.csv",
+    "description": "Best binary public model for has_contraindications. Ensemble of tuned TF-IDF and CatBoost with missing indicators and append-only medical tokens.",
+    "created_at": "2026-05-17",
+    "input_format": "CSV-like test data with exam_row_id and medical examination fields.",
+    "output_format": "exam_row_id,has_contraindications with True/False values."
+  },
+  "battle_public_best": {
+    "score": 0.55385,
+    "model_path": "models/tfidf_factor_pairwise.pkl; models/factor_thresholds.json; binary gate from binary_public_best",
+    "submission_path": "submissions/final/submission_battle_public_best.csv",
+    "description": "Best battle submission. Uses binary gate plus factor model with per-factor thresholds and strict filtering by assigned_harmful_factors.",
+    "created_at": "2026-05-17",
+    "input_format": "CSV-like test data with exam_row_id, assigned_harmful_factors and medical text fields.",
+    "output_format": "exam_row_id,factors. Empty factor set is encoded as 0; multiple factors are separated with semicolon without spaces."
+  }
+}

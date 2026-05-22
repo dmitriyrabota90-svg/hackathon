@@ -1,0 +1,2 @@
+full_name,age,sex,profession,harmful_factors,hearing_loss,unknown_note
+Иванов Иван Иванович,45,М,Сварщик,"6.1; 17",false,дополнительная колонка сохраняется в raw_data_json

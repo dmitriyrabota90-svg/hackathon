@@ -1,0 +1,1 @@
+"""ProfPat AI backend package."""

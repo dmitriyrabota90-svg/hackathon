@@ -1,0 +1,26 @@
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    environment:
+      PROFPAT_DATABASE_URL: sqlite:////app/backend/storage/profpat_ai.db
+      PROFPAT_UPLOAD_DIR: /app/backend/storage/uploads
+    volumes:
+      - profpat_backend_storage:/app/backend/storage
+    ports:
+      - "8000:8000"
+
+  frontend:
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+    environment:
+      NEXT_PUBLIC_API_BASE_URL: http://localhost:8000/api
+    ports:
+      - "3000:3000"
+    depends_on:
+      - backend
+
+volumes:
+  profpat_backend_storage:

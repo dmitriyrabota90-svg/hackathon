@@ -1,0 +1,7 @@
+# Battle submission validation
+
+| file                                                            |   row_count | row_count_ok   | columns_ok   | order_ok   |   nan_values | no_nan_ok   |   empty_factors | no_empty_factors_ok   |   spaces_after_semicolon | no_spaces_ok   | only_semicolon_separator_ok   | subset_assigned_ok   | valid   |
+|:----------------------------------------------------------------|------------:|:---------------|:-------------|:-----------|-------------:|:------------|----------------:|:----------------------|-------------------------:|:---------------|:------------------------------|:---------------------|:--------|
+| C:\Hack_vk\submissions\final\submission_battle_factors_only.csv |        6215 | True           | True         | True       |            0 | True        |               0 | True                  |                        0 | True           | True                          | True                 | True    |
+| C:\Hack_vk\submissions\final\submission_battle_binary_gate.csv  |        6215 | True           | True         | True       |            0 | True        |               0 | True                  |                        0 | True           | True                          | True                 | True    |
+| C:\Hack_vk\submissions\final\submission_battle_final.csv        |        6215 | True           | True         | True       |            0 | True        |               0 | True                  |                        0 | True           | True                          | True                 | True    |

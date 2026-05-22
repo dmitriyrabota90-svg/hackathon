@@ -1,0 +1,2 @@
+full_name,age,sex,profession,work_experience_years,harmful_factors,blood_pressure_systolic,blood_pressure_diastolic,glucose,cholesterol,hearing_loss,vision_status,neurologist_conclusion,psychiatrist_conclusion,narcologist_conclusion,lab_abnormalities,diagnosis_codes
+Иванов Иван Иванович,45,М,Машинист,12,шум,150,95,5.2,6.5,true,коррекция очками,без особенностей,пройден,пройден,"повышенный холестерин",I10

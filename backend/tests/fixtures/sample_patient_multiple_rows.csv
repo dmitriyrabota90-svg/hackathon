@@ -1,0 +1,3 @@
+full_name,age,sex,profession,work_experience_years,harmful_factors,hearing_loss,lab_abnormalities,diagnosis_codes
+Иванов Иван Иванович,45,М,Машинист,12,шум,true,,H90
+Сидорова Анна Сергеевна,39,Ж,Лаборант,8,бензол,false,"лейкопения",D72
