@@ -1,3 +1,19 @@
+# Medical AI Assistant for Occupational Health Screening
+
+> Hackathon project for detecting possible occupational health contraindications using medical examination data, text features and classical machine learning.
+
+This project was developed during the **MMC x VK Data Hack**.
+The goal was to build an AI assistant that helps an occupational health physician quickly analyze medical examination records, identify possible contraindications and highlight risk factors that require additional attention.
+
+The system does **not replace a doctor** and does not make a final medical decision.
+It works as a decision-support tool: it speeds up primary analysis, structures medical data and provides explainable hints for expert review.
+
+**Core stack:** Python · CatBoost · TF-IDF · Scikit-learn · FastAPI · TypeScript
+
+---
+
+## Русская версия
+
 # AI-ассистент врача-профпатолога для выявления противопоказаний к профдеятельности
 
 ## Краткое описание
